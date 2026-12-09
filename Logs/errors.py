@@ -37,7 +37,7 @@ class ERROR(BaseException):
     ]
 
     __COMM_codes = [    # 11XX
-
+        "1100 - Failed to connect to or register with daemon"
     ]
 
     __ADCS_codes = [    # 13XX
