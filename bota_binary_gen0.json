@@ -4,7 +4,7 @@
         "serial_number": "SN000853",
         "communication_interface_name": "Bota_Binary_gen0",
         "communication_interface_params":  {
-            "com_port": "/dev/ttyACM0",
+            "com_port": "/dev/ttUSB0",
             "baudrate": 460800
         },
         "sensor_operation_params": {
