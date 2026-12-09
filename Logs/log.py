@@ -33,6 +33,14 @@ __codes__ = {
         99: ["CRITICAL ERROR - experiment not safely terminated", False],
 
     #Communication Events 0100 - 0199
+        100: ["Connecting to daemon", False],
+        101: ["Connected to daemon", False],
+        102: ["Requested DCE authority", False],
+        103: ["Renewed DCE authority", True],
+        104: ["Relinquished DCE authority", False],
+        105: ["Sent telemetry", True],
+        106: ["Sent force-torque bulk data", True],
+        107: ["Requested bulk video upload", False],
 
     #N/A 0200-0299
 
