@@ -12,6 +12,7 @@ pillow==12.1.1
 pydantic==2.12.5
 pydantic_core==2.41.5
 pyparsing==3.3.2
+RPi.GPIO==0.7.1
 python-dateutil==2.9.0.post0
 six==1.17.0
 typing-inspection==0.4.2
